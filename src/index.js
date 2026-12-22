@@ -1,4 +1,4 @@
-/*! @loggerai/browser · https://loggerai.uk
+/*! @loggerai/browser · https://loggerai.dev
  * Records what happens in a web app (pages, clicks, requests, errors) as a session, sends
  * its errors to the Errors page, and links each request to what the server did with it.
  * Never records what people type. Safe to import while rendering on the server: nothing
