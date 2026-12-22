@@ -9,7 +9,7 @@ import { mountReportButton, showReportSheet } from "./report-ui.js";
 
 export { VERSION };
 export { canCapture, lrec as encodeRecording, mountReportButton, showReportSheet } from "./report-ui.js";
-export const DEFAULT_ENDPOINT = "https://loggerapp.ehigiator.com/api/v1/ingest/batch";
+export const DEFAULT_ENDPOINT = "https://ingest.loggerai.dev/api/v1/ingest/batch";
 
 const MASK = "[REDACTED]";
 const MAX_EVENTS = 1000;     // waiting to be sent; the oldest go first

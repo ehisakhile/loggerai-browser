@@ -47,7 +47,7 @@ test("records the session, pages, clicks and requests, with secrets masked", asy
   await window.fetch("/api/cart?access_token=xyz");
   L.flush();
   const [b] = batches();
-  assert.equal(sent[sent.length - 1].url, "https://loggerapp.ehigiator.com/api/v1/ingest/batch?key=pk_test_1");
+  assert.equal(sent[sent.length - 1].url, "https://ingest.loggerai.dev/api/v1/ingest/batch?key=pk_test_1");
   assert.equal(b.sessions[0].id, L.sessionId());
   assert.equal(b.sessions[0].user, "7");
   assert.equal(b.release, "v2");
